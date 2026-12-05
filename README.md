@@ -18,7 +18,7 @@
 
 ---
 
-## `> hello_card`
+## `> hellocard`
 
 <div align="center">
 <img src="assets/hello-card.svg" alt="Developer ID card that flips between front and a HELLO my name is tag, with now playing, right now and rotating hello" width="100%" />
